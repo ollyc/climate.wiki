@@ -1,6 +1,6 @@
 # Once we've got the attention of someone with power, what can we ask them to do?
 
-## Policitians
+## Politicians
 
 - Declare a climate emergency
 - Stop fossil fuel subsidies
