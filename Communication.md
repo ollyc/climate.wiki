@@ -6,5 +6,4 @@ How to communicate about climate change?
 
 - How to talk to kids about climate change (without scaring the bejeezus out of them): https://blog.usejournal.com/how-to-talk-to-kids-about-climate-change-3465079793f1
 
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/RkklaXhbTuA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/RkklaXhbTuA/0.jpg)](http://www.youtube.com/watch?v=RkklaXhbTuA "Video Title")
