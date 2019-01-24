@@ -56,3 +56,9 @@ Cette grève se poursuit tous les vendredis à travers le monde:
 - les "grands-parents pour le climat" ont rédigé une lettre avec une liste assez concrète de demandes aux élus après les élections d'octobre: 
     http://gpclimat.be/wp-content/uploads/2018/11/181123-Message-GPC-aux-%C3%A9lus.pdf
 
+## News
+
+- 24/01/2019     
+   - [Liège](https://www.lavenir.net/cnt/dmf20190124_01285985)      
+   - [Hannut](https://www.sudinfo.be/id97922/article/2019-01-24/les-eleves-hannutois-manifestent-pour-le-climat-photos-et-video)
+   - [Bruxelles]()     
