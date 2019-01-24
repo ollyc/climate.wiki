@@ -5,6 +5,7 @@
 - Declare a climate emergency
 - Stop fossil fuel subsidies
 - Invest in renewables
+- Investir dans la recherche et le développement des technologies qui permettent la réduction du CO2
 
 ## Businesses
 
