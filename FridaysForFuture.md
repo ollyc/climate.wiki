@@ -20,26 +20,48 @@ School strike for climate, support, events, etc...
 - Greta Thunberg challenges companies and policy makers at the World Economic Forum in Davos - January 22 2019    
     https://youtu.be/PxIxxFwQnh4    
     Some people say that we are not doing enough to fight climate change.      
+        *Certains disent qu'on ne fait pas assez pour combattre le changement climatique.*    
     But that is not true.     
+        *Mais ce n'est pas vrai.*    
     Because to "not do enough" you have to do something.     
+        *Car pour "ne pas faire assez", il faudrait d'abord "faire quelque chose".*     
     And the truth is we are basically not doing anything.      
+        *Et en fait, on ne fait rien.*    
     Yes, some people are doing more than they can but they are too few or too far away from power to make a difference today.      
+        *Oui, certains sont en train de faire même plus que leur possible, mais ils ne sont pas assez nombreux, ou trop éloignés du pouvoir pour faire une différence aujourd'hui.*     
     Some people say that the climate crisis is something that we all have created.     
+        *Certains disent que le changement climatique a été créé par tous.*        
     But that is just another convenient lie.     
+        *Mais ce n'est qu'un mensonge facile de plus.*     
     Because if everyone is guilty then no one is to blame.     
+        *Car si tout le monde est coupable, alors personne n'est à blamer.*    
     And someone is to blame.     
-    Some people - some companies and some decision m akers in particular - has known exactly what priceless values they are sacrificing to continue making unimaginable amounts of money.     
+        *Or certains /sont/ à blamer.*    
+    Some people - some companies and some decision makers in particular - has known exactly what priceless values they are sacrificing to continue making unimaginable amounts of money.     
+        *Certains - certaines entreprises et certains décideurs en particulier - ont toujours su quelles valeurs inestimables ils devaient sacrifier pour continuer à gagner des sommes d'argent inimaginables.*    
     I want to challenge those companies and those decision makers into real and bold climate action.     
+        *Je mets ces entreprises et ces décideurs au défi de prendre des mesures concrètes et audacieuses pour lutter contre le changement climatique.*     
     To set their economic goals aside and to safeguard the future living conditions for human kind.     
+        *De mettre de côté leurs objectifs économiques et sauvegarder les conditions de vie futures de l'humanité.*     
     I don't believe for one secondthat you will rise to that challenge.     
+        *Je ne crois pas une seule seconde que vous relèverez ce défi.*     
     But I want to ask you all the same.     
+        *Mais je vous le demande tout de même.*     
     I ask you to prove me wrong.     
+        *Je vous demande de prouver que j'ai tort.*     
     For the sake of your children, for the sake of your grandchildren.     
+        *Pour la survie de vos enfants, de vos petits-enfants.*     
     For the sake of life and this beautiful living planet.     
+        *Pour le bien de la vie et de cette belle planète.*     
     I ask you to stand on the right side of history.     
+        *Je vous demande de vous placer du bon côté de l'histoire.*     
     I ask you to pledge to do everything in your power to push your own business or government in line with a 1.5 degree world.     
-    Will you pledge to do that? Will you pledge to join me, and the people all around the world in doing whatever it takes.     
-    #WhateverItTakes
+        *Je vous demande de vous engager à faire tout ce qui est en votre pouvoir pour pousser votre propre entreprise ou votre gouvernement dans le sens d'un monde à 1,5 degré.*     
+    Will you pledge to do that?     
+        *Vous engagerez-vous à le faire?*     
+    Will you pledge to join me, and the people all around the world in doing whatever it takes.     
+        *Vous engagerez-vous à vous joindre à moi et aux gens du monde entier pour faire ce qu'il faut, quoi qu'il en coûte?.*
+
 
 Cette grève se poursuit tous les vendredis à travers le monde:      
 - https://fridaysforfuture.org/
