@@ -17,6 +17,30 @@ School strike for climate, support, events, etc...
     Possible d'activer la traduction automatique anglais > français (voir paramètres de la vidéo, en bas à droite):     
     https://www.youtube.com/embed/AGNu5EU4o6g?hl=fr&cc_load_policy=1     
 
+- Greta Thunberg challenges companies and policy makers at the World Economic Forum in Davos - January 22 2019    
+    https://youtu.be/PxIxxFwQnh4    
+    Some people say that we are not doing enough to fight climate change.      
+    But that is not true.     
+    Because to "not do enough" you have to do something.     
+    And the truth is we are basically not doing anything.      
+    Yes, some people are doing more than they can but they are too few or too far away from power to make a difference today.      
+    Some people say that the climate crisis is something that we all have created.     
+    But that is just another convenient lie.     
+    Because if everyone is guilty then no one is to blame.     
+    And someone is to blame.     
+    Some people - some companies and some decision m akers in particular - has known exactly what priceless values they are sacrificing to continue making unimaginable amounts of money.     
+    I want to challenge those companies and those decision makers into real and bold climate action.     
+    To set their economic goals aside and to safeguard the future living conditions for human kind.     
+    I don't believe for one secondthat you will rise to that challenge.     
+    But I want to ask you all the same.     
+    I ask you to prove me wrong.     
+    For the sake of your children, for the sake of your grandchildren.     
+    For the sake of life and this beautiful living planet.     
+    I ask you to stand on the right side of history.     
+    I ask you to pledge to do everything in your power to push your own business or government in line with a 1.5 degree world.     
+    Will you pledge to do that? Will you pledge to join me, and the people all around the world in doing whatever it takes.     
+    #WhateverItTakes
+
 Cette grève se poursuit tous les vendredis à travers le monde:      
 - https://fridaysforfuture.org/
 - Twitter: #ClimateStrike, #FridaysForFuture, #GretaThunberg, ...
