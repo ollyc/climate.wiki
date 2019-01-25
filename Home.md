@@ -18,5 +18,5 @@ Information about climate activism and concrete actions
 [FRIDAYS FOR FUTURE](FridaysForFuture)     
 School strike for climate, support, events, etc...
 
-[DEMANDS](Demands)
+[DEMANDS](Demands)        
 Once we've got the attention of someone with influence, what do we ask them to do?
