@@ -14,3 +14,7 @@ Videos, talks, readings of interest...
   - https://education.francetv.fr/matiere/actualite/ce1/video/c-est-quoi-la-conference-internationale-des-jeunes-pour-le-climat
   - https://education.francetv.fr/matiere/developpement-durable/ce1/video/pas-plus-de-2degc-d-ou-vient-cet-objectif-pour-le-climat
   - https://education.francetv.fr/matiere/developpement-durable/ce1/video/c-est-quoi-un-refugie-climatique
+
+Talk by Gail Bradbrook - Rising Up - Extinction Recellion
+- https://www.youtube.com/embed/b2VkC4SnwY0?cc_load_policy=1 (sous-titres en anglais)
+- https://amara.org/en/videos/LELgrajXiXAf/fr/2376964/ (sous-titres en français)
