@@ -18,3 +18,12 @@ Videos, talks, readings of interest...
 Talk by Gail Bradbrook - Rising Up - Extinction Recellion
 - https://www.youtube.com/embed/b2VkC4SnwY0?cc_load_policy=1 (sous-titres en anglais)
 - https://amara.org/en/videos/LELgrajXiXAf/fr/2376964/ (sous-titres en français)
+
+
+
+Fédération Inter-Environnement Wallonie - des associations au service de l'environnement      
+- https://www.iew.be/
+
+
+Opinion - Philippe Lamberts, Co-président du Groupe des Verts/ALE au Parlement européen      
+- https://www.levif.be/actualite/europe/taxation-des-multinationales-pourquoi-fermer-les-yeux/article-opinion-1084279.html
