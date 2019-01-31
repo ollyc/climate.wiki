@@ -35,8 +35,12 @@ Julia Steinberger
 (https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-2-d-is-for-divest-9bbcbc694348)      
 [An Audacious Toolkit: Actions Against Climate Breakdown (Part 3: I is for Individual)]
 (https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-3-i-is-for-individual-f510ee035e13)
+
 Fédération Inter-Environnement Wallonie - des associations au service de l'environnement      
 - https://www.iew.be/
+
+Réponse aux climatosceptiques       
+https://reseauactionclimat.org/reponses-climatosceptiques/
 
 
 Opinion - Philippe Lamberts, Co-président du Groupe des Verts/ALE au Parlement européen      
