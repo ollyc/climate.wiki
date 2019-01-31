@@ -19,8 +19,22 @@ Talk by Gail Bradbrook - Rising Up - Extinction Recellion
 - https://www.youtube.com/embed/b2VkC4SnwY0?cc_load_policy=1 (sous-titres en anglais)
 - https://amara.org/en/videos/LELgrajXiXAf/fr/2376964/ (sous-titres en français)
 
+BBC articles:     
+- what is the Paris agreement? https://www.bbc.com/news/science-environment-35073297
 
+Site fédéral belge pour une information fiable sur les changements climatiques              
+https://www.climat.be/fr-be/politiques/politique-belge/rapportage/progres-escomptes/      
 
+Open letter signed by 3200 Belgian scientists supporting the school strike
+https://uahost.uantwerpen.be/s4climate/
+
+Julia Steinberger        
+[An Audacious Toolkit: Actions Against Climate Breakdown (Part 1: A is for Advocacy)]
+(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-1-a-is-for-advocacy-7baa108f00e9)      
+[An Audacious Toolkit: Actions Against Climate Breakdown (Part 2: D is for Divest)]
+(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-2-d-is-for-divest-9bbcbc694348)      
+[An Audacious Toolkit: Actions Against Climate Breakdown (Part 3: I is for Individual)]
+(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-3-i-is-for-individual-f510ee035e13)
 Fédération Inter-Environnement Wallonie - des associations au service de l'environnement      
 - https://www.iew.be/
 
