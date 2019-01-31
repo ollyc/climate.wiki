@@ -24,6 +24,9 @@ School strike for climate, support, events, etc...
 - Greta Thunberg - They say they care very much, but obviously they don't - 23 January 2019     
     https://www.youtube.com/embed/y6iBYnG8Oyw
 
+- Greta Thunberg - Our house is on fire      
+    https://amp.theguardian.com/environment/2019/jan/25/our-house-is-on-fire-greta-thunberg16-urges-leaders-to-act-on-climate
+
 Cette grève se poursuit tous les vendredis à travers le monde:      
 - https://fridaysforfuture.org/
 - Twitter: #ClimateStrike, #FridaysForFuture, #GretaThunberg, ...
