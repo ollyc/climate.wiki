@@ -40,8 +40,12 @@ Cette grève se poursuit tous les vendredis à travers le monde:
 - version des jeudis par les élèves flamands:     
      leur appel (sous-titres en anglais): https://www.facebook.com/2395129133835855/videos/373156863443853/       
      jeudi 10/01, ils étaient 3000 -> ils ont obtenu grâce à cela un entretien avec plusieurs ministres.      
-     jeudi 17/01, 12500 ont fait l'école buissonnière :)!!!      
+     jeudi 17/01, 12500 ont fait l'école buissonnière :)!!!     
+     jeudi 24/01, 35000 à Bruxelles, 1500 à Liège!       
      Et ils ne sont pas près de lâcher la pression, jusqu'aux élections (ce serait bien que cela ne s'arrête pas aux élections cela dit).
+- jeudi 31/01/2019: 15000 à Liège!      
+    https://twitter.com/BenjaHermann/status/1090963094740918272      
+    https://www.bbc.com/news/world-europe-47070853      
 
 ## Events
 
