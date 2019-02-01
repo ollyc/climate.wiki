@@ -55,6 +55,8 @@ Cette grève se poursuit tous les vendredis à travers le monde:
 - https://www.facebook.com/YouthforclimateLiege/
 - https://www.facebook.com/Youth-For-Climate-2395129133835855/)
 
+Youth Mouvement in the US: http://thisiszerohour.org/who-we-are/
+
 ## Support
 
 - https://creatingcurriculum.wordpress.com/2018/12/17/supporting-students-who-choose-to-climatestrike-part-1/
