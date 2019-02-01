@@ -42,6 +42,8 @@ Fédération Inter-Environnement Wallonie - des associations au service de l'env
 Réponse aux climatosceptiques       
 https://reseauactionclimat.org/reponses-climatosceptiques/
 
+Plateforme Wallonne / GIEC - lettre d'information     
+http://plateforme-wallonne-giec.be/lettre
 
 Opinion - Philippe Lamberts, Co-président du Groupe des Verts/ALE au Parlement européen      
 - https://www.levif.be/actualite/europe/taxation-des-multinationales-pourquoi-fermer-les-yeux/article-opinion-1084279.html
