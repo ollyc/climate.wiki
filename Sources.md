@@ -29,12 +29,14 @@ Open letter signed by 3200 Belgian scientists supporting the school strike
 https://uahost.uantwerpen.be/s4climate/
 
 Julia Steinberger        
-[An Audacious Toolkit: Actions Against Climate Breakdown (Part 1: A is for Advocacy)]
-(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-1-a-is-for-advocacy-7baa108f00e9)      
-[An Audacious Toolkit: Actions Against Climate Breakdown (Part 2: D is for Divest)]
-(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-2-d-is-for-divest-9bbcbc694348)      
-[An Audacious Toolkit: Actions Against Climate Breakdown (Part 3: I is for Individual)]
-(https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-3-i-is-for-individual-f510ee035e13)
+An Audacious Toolkit: Actions Against Climate Breakdown     
+- [Part 1: A is for Advocacy](https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-1-a-is-for-advocacy-7baa108f00e9)    
+- [Part 2: D is for Divest](https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-2-d-is-for-divest-9bbcbc694348)      
+- [Part 3: I is for Individual](https://medium.com/@JKSteinberger/an-audacious-toolkit-actions-against-climate-breakdown-part-3-i-is-for-individual-f510ee035e13)
+
+Sydney Azari - Oct 14, 2018 (linked from Julia Steinberger)     
+[IPCC Report: First Thoughts on Next Steps](https://medium.com/@TSymmetry/ipcc-report-first-thoughts-on-next-steps-21b53d12528f)
+
 
 Fédération Inter-Environnement Wallonie - des associations au service de l'environnement      
 - https://www.iew.be/
