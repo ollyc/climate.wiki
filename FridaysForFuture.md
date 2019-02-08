@@ -59,6 +59,9 @@ Youth Mouvement in the US: http://thisiszerohour.org/who-we-are/
 
 ## Support
 
+
+- climate coach: animations gratuites dans des classes du 3e degré du secondaire, défis et opportunités liés aux changements climatiques et à la transition vers une société décarbonée, outil éducatif My2050, changements technologiques et comportementaux nécessaires pour réaliser une telle transition, développement de leur propre scénario bas carbone. Vidéo introductive: https://www.youtube.com/watch?v=9wlkkSCkVgM
+
 - https://creatingcurriculum.wordpress.com/2018/12/17/supporting-students-who-choose-to-climatestrike-part-1/
 - https://creatingcurriculum.wordpress.com/2018/12/17/supporting-students-who-choose-to-climatestrike-part-2/      
 - un documentaire sur l'effet de serre, comment ça marche. Ca remonte à 2015, mais très clair.      
