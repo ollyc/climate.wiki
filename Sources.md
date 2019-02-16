@@ -49,3 +49,8 @@ http://plateforme-wallonne-giec.be/lettre
 
 Opinion - Philippe Lamberts, Co-président du Groupe des Verts/ALE au Parlement européen      
 - https://www.levif.be/actualite/europe/taxation-des-multinationales-pourquoi-fermer-les-yeux/article-opinion-1084279.html
+
+Félicien Bogaerts      
+- appel pour le 27 janvier: https://www.facebook.com/lebiaisvert/videos/301946240673913/
+- coup de gueule #9 - petit colibri, gros alibi: https://www.facebook.com/lebiaisvert/videos/2263930747228835/
+- prise de parole le 27 janvier: https://www.facebook.com/lebiaisvert/videos/2574280492798475/
