@@ -55,3 +55,10 @@ Félicien Bogaerts
 - prise de parole le 27 janvier: https://www.facebook.com/lebiaisvert/videos/2574280492798475/
 - coup de gueule #9 - petit colibri, gros alibi: https://www.facebook.com/lebiaisvert/videos/2263930747228835/
 - un lien au sujet de Sign For My Future (by Lora Verheecke): https://pour.press/mefiez-vous-de-sign-for-my-future/
+
+#### Plastic wrapping and food waste
+
+- https://lowcarbonbuildings.wordpress.com/2018/02/26/why-does-fresh-food-go-off/
+- https://lowcarbonbuildings.wordpress.com/2018/03/15/in-praise-of-plastic/
+- https://lowcarbonbuildings.wordpress.com/2018/05/08/on-why-we-should-continue-to-buy-food-wrapped-in-plastic/
+
