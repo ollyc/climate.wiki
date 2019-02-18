@@ -52,5 +52,6 @@ Opinion - Philippe Lamberts, Co-président du Groupe des Verts/ALE au Parlement 
 
 Félicien Bogaerts      
 - appel pour le 27 janvier: https://www.facebook.com/lebiaisvert/videos/301946240673913/
-- coup de gueule #9 - petit colibri, gros alibi: https://www.facebook.com/lebiaisvert/videos/2263930747228835/
 - prise de parole le 27 janvier: https://www.facebook.com/lebiaisvert/videos/2574280492798475/
+- coup de gueule #9 - petit colibri, gros alibi: https://www.facebook.com/lebiaisvert/videos/2263930747228835/
+- un lien au sujet de Sign For My Future (by Lora Verheecke): https://pour.press/mefiez-vous-de-sign-for-my-future/
