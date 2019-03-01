@@ -8,6 +8,20 @@ How to communicate about climate change?
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/RkklaXhbTuA/0.jpg)](http://www.youtube.com/watch?v=RkklaXhbTuA "Video Title")
 
+## How to use images effectively
+
+“Images without people on them are unable to tell a human story”  http://www.bbc.com/future/story/20181115-why-climate-change-photography-needs-a-new-look
+
+http://climatevisuals.org/evidence-behind-climate-visuals
+1. Show real people
+2. Tell new stories: less familiar = more thought-provoking
+3. Show problematic behaviours at scale: an image of a single driver may provoke defensiveness, a congested highway less so
+4. Show climate impacts, not causes or solutions: couple images of impacts (floods etc) with a concrete behavioural action for most effect
+5. Show local impacts if possible: but link it to the global context, it's important people see the bigger picture too
+6. Be very careful with protest imagery: photos of protests or 'typical activists' provoked cynicism and alienate people who do not identify with these groups (ie the majority of people)
+7. Understand your audience's political views: images of climate solutions produced positive responses across the spectrum; images of distant climate impacts produced little response among those on the political right
+
+
 ### Contradictions promesses versus réalisations et autres absurdités:
 
 - https://www.lalibre.be/debats/opinions/la-belgique-medaille-d-or-mondiale-de-l-hypocrisie-climatique-5c5057937b50a6072424f0c0
