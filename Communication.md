@@ -2,6 +2,8 @@
 
 How to communicate about climate change?
 
+- [How to have a use conversation about climate change](https://www.elephantjournal.com/2019/02/how-to-have-a-useful-conversation-about-climate-change-a-10-step-roadmap-to-get-us-talking-about-it/)
+
 - Communicating Climate Change: A Guide for Educators, Cornell University Press (pdf, 144 pages) http://www.cornellopen.org/9781501730795/communicating-climate-change/
 
 - How to talk to kids about climate change (without scaring the bejeezus out of them): https://blog.usejournal.com/how-to-talk-to-kids-about-climate-change-3465079793f1
