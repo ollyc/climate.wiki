@@ -62,6 +62,37 @@ Youth Mouvement in the US: http://thisiszerohour.org/who-we-are/
 
 ## Support
 
+- Climate song - made for Global strike for future
+
+    https://twitter.com/i/status/1102255133948301314
+
+    Are you are you     
+    Coming to the streets     
+    Let's see let's see together         
+    Where this growing movement leads          
+    Big change is coming      
+    That's why we sing this song      
+    The old story of money        
+    and eternal growth is wrong           
+    
+    What are we     
+    Going to do now     
+    When everyone is arguing         
+    And claiming their own crown     
+    So start working together       
+    to save all our lives      
+    before it is too late         
+    and our fate arrives           
+    
+    Are you are you     
+    Coming to the streets     
+    Let's see let's see together         
+    Where this growing movement leads          
+    As sea levels are rising      
+    then we are rising too      
+    we have to heal our planet        
+    it's our common future dude           
+    
 
 - climate coach: animations gratuites dans des classes du 3e degré du secondaire, défis et opportunités liés aux changements climatiques et à la transition vers une société décarbonée, outil éducatif My2050, changements technologiques et comportementaux nécessaires pour réaliser une telle transition, développement de leur propre scénario bas carbone. Vidéo introductive: https://www.youtube.com/watch?v=9wlkkSCkVgM
 
