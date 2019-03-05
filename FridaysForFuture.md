@@ -75,6 +75,8 @@ Youth Mouvement in the US: http://thisiszerohour.org/who-we-are/
 - les revendications des élèves flamands: https://www.facebook.com/Youth-For-Climate-2395129133835855/.
     Cela peut être une base. Il est important de demander des choses concrètes et assez précises, à discuter entre élèves, avec les profs, parents, etc...
 
+- blog post by Julia Steinberger: https://medium.com/@JKSteinberger/gaslighting-the-climate-striking-students-e57d9e60488c
+
 - les "grands-parents pour le climat" ont rédigé une lettre avec une liste assez concrète de demandes aux élus après les élections d'octobre: 
     http://gpclimat.be/wp-content/uploads/2018/11/181123-Message-GPC-aux-%C3%A9lus.pdf
 
