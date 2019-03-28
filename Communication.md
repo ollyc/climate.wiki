@@ -1,5 +1,12 @@
 # Communication
 
+Songs for climate
+
+https://www.youtube.com/watch?v=zaxiIZlJqlU
+
+https://www.youtube.com/watch?v=fLq2jQf0U6w
+
+
 How to communicate about climate change?
 
 - [How to have a use conversation about climate change](https://www.elephantjournal.com/2019/02/how-to-have-a-useful-conversation-about-climate-change-a-10-step-roadmap-to-get-us-talking-about-it/)
